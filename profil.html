@@ -1,0 +1,38 @@
+<?php
+// --- Bagian Data (Logika PHP) ---
+$nama_lengkap   = "Aufaa Zhafir Wicaksana";
+$nim            = "102022400259";
+$fakultas       = "Fakultas Rekayasa Industri";
+$program_studi  = "S1 Sistem Informasi";
+$url_foto       = "japir.jpg"; 
+$link_github    = "https://github.com/Aufaa-Zhafir-Wicaksana";
+$link_instagram = "https://instagram.com/zhvrrrrrr_";
+?>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Personal - <?php echo htmlspecialchars($nama_lengkap); ?></title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        
+        <img src="<?php echo htmlspecialchars($url_foto); ?>" alt="Foto Profil" class="profile-pic">
+
+        <h1><?php echo htmlspecialchars($nama_lengkap); ?></h1>
+        <p><?php echo htmlspecialchars($nim); ?></p>
+        <p><?php echo htmlspecialchars($fakultas); ?> / <?php echo htmlspecialchars($program_studi); ?></p>
+
+        <div class="social-links">
+            <a href="<?php echo htmlspecialchars($link_github); ?>" target="_blank">Github</a>
+            <a href="<?php echo htmlspecialchars($link_instagram); ?>" target="_blank">IG</a>
+        </div>
+        
+    </div>
+
+</body>
+</html>
